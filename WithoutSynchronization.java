@@ -61,7 +61,7 @@ public class WithoutSynchronization {
         } catch (InterruptedException e) {
             //restore the status of the interruption
             Thread.currentThread().interrupt();
-            System.out.println("Interruption occured!\n");
+            System.out.println("Interruption occurred!\n");
         }
     }
 
@@ -75,7 +75,7 @@ public class WithoutSynchronization {
 
         //Loop through every user to create the UserThread objects.
         for(int i = 0; i < USERS; i++) {
-            users[i] = new UserThread("Users" + (i + 1));
+            users[i] = new UserThread("User" + (i + 1));
 
             //The start() methods start a new thread which executes the run() method.
             users[i].start();
